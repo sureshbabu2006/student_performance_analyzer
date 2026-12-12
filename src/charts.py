@@ -222,3 +222,48 @@ def create_eda_dashboard(df):
     )
 
     plt.show()
+def correlation_heatmap(df):
+
+    columns = [
+        "Attendance_Pct",
+        "Study_Hours_Per_Week",
+        "Math",
+        "Python",
+        "Statistics",
+        "DBMS",
+        "English"
+    ]
+
+    correlation = df[columns].corr()
+
+    plt.figure(figsize=(10, 7))
+
+    image = plt.imshow(
+        correlation,
+        cmap="coolwarm",
+        vmin=-1,
+        vmax=1
+    )
+
+    plt.colorbar(image)
+
+    plt.xticks(
+        range(len(columns)),
+        columns,
+        rotation=45
+    )
+
+    plt.yticks(range(len(columns)), columns)
+
+    for i in range(len(columns)):
+        for j in range(len(columns)):
+            plt.text(
+                j, i,
+                round(correlation.iloc[i, j], 2),
+                ha="center",
+                va="center"
+            )
+
+    plt.title("Student Performance Correlation Heatmap")
+    plt.tight_layout()
+    plt.show()
