@@ -1,0 +1,25 @@
+Student Performance Analyzer – Key EDA Insights
+
+1. Dataset Cleaning
+
+The original dataset contained 510 records. After identifying and removing 10 exact duplicate records, the final dataset contained 500 unique student records.
+
+2. Missing Data Analysis
+
+Extracurricular information was missing for 178 students, representing 35.6% of the dataset. These missing values were retained because their actual meaning could not be determined from the available data.
+
+3. Department Performance
+
+The Mechanical department achieved the highest average marks of 61.83, followed by ECE with 61.61. Commerce recorded the lowest department average of 59.19.
+
+4. Grade Distribution
+
+B was the most frequently awarded grade, with 174 students. The remaining students were distributed across B+, A, C, F, and A+ grades.
+
+5. Student Results
+
+According to the project's pass criteria, 387 students passed and 113 students failed. A student was considered to have passed only if they scored at least 40 marks in every subject.
+
+Conclusion
+
+The exploratory data analysis helped identify student performance patterns, department-wise differences, missing information, grade distribution, and relationships between study hours and academic performance. The visualizations and statistical summaries provide a clear overview of the dataset.
