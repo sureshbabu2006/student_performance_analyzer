@@ -21,7 +21,7 @@ Student Performance Analyzer – Key EDA Insights
 - Students with below 60% attendance achieved the lowest average marks of 50.57.
 - Average marks increased consistently across all five attendance groups.
 - The 80–90% attendance group contained the largest number of students (186).
-- The difference between the highest and lowest attendance group averages was 15.96 marks.
+- The difference between the highest and lowest attendance group averages was 15.96 mark.
 Conclusion:
 
 The exploratory data analysis helped identify student performance patterns, department-wise differences, missing information, grade distribution, and relationships between study hours and academic performance. The visualizations and statistical summaries provide a clear overview of the dataset..
